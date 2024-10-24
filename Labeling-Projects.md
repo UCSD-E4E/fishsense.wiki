@@ -15,4 +15,6 @@ To label, follow these steps:
 5. When finished, click submit.
 
 # Lasers
+Navigate to the [FishSense Laser](https://labeler.e4e.ucsd.edu/projects/10) in Label Studio.
+
 You will be presented with images containing zero, one, or two lasers.  The majority of these images will contain only a single laser.  These lasers may be red or green.  So that this data can be used for both processing and data analysis, please select the proper label for the laser you are labeling.  For example, if you are labeling a red laser, please select "Red Laser" as your label.  It is necessary to get the dot as close to the center of the laser as possible.  Error in distance measurements are introduced if not properly centered.
