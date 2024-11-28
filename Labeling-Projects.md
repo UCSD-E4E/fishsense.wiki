@@ -43,3 +43,8 @@ There are three ways of labeling-- using brush, keypoint, or rectangle.
     Place keypoints on the target fish. Masks will be generated based on the keypoints. If the mask looks good to you. You can choose accept. Otherwise, you can either reject the mask or accept it and then use brush to make manual adjustments. Also remember to delete the keypoint labels afterwards.(We only need the segmentation labels!)
  
 <img width="1000" alt="Screenshot 2024-11-27 at 5 14 10 PM" src="https://github.com/user-attachments/assets/d7f5f418-ab14-4a24-9b31-794800b7fe33">
+
+- ** Rectangle Labels**\
+     Click on "Auto-Detect" and choose keypoints. Then choose "Fish 5" under "Rectangle Labels."
+
+ 
