@@ -28,7 +28,7 @@ Step 3: Select "Label All Tasks."
 <img width="769" alt="Screenshot 2024-11-27 at 1 44 58 PM" src="https://github.com/user-attachments/assets/9d241099-d527-42f6-b914-1183746ee6b8">
 Step 4: Turn on "Auto-Annotation."
 <img width="996" alt="Screenshot 2024-11-27 at 4 44 22 PM" src="https://github.com/user-attachments/assets/89b3d9ac-610a-43fb-b067-bfff1100a444">
-Step 5: Segmentation Labeling.\
+Step 5: Start segmentation labeling.\
 There are three ways of labeling-- using brush, keypoint, or rectangle. 
 - **Brush Labels**\
     Click on "Auto-Detect" and choose brush. Then choose "Fish 1" under "Brush Labels."
@@ -44,7 +44,7 @@ There are three ways of labeling-- using brush, keypoint, or rectangle.
  
 <img width="1000" alt="Screenshot 2024-11-27 at 5 14 10 PM" src="https://github.com/user-attachments/assets/d7f5f418-ab14-4a24-9b31-794800b7fe33">
 
-- ** Rectangle Labels**\
+- **Rectangle Labels**\
      Click on "Auto-Detect" and choose keypoints. Then choose "Fish 5" under "Rectangle Labels."
 
  
