@@ -40,3 +40,6 @@ There are three ways of labeling-- using brush, keypoint, or rectangle.
     Click on "Auto-Detect" and choose keypoints. Then choose "Fish 3" under "Keypoint Labels."
 
 <img width="982" alt="Screenshot 2024-11-27 at 5 04 11 PM" src="https://github.com/user-attachments/assets/d7098308-4cf2-4d59-a46e-0fd8a31fb352">
+    Put keypoints on the target fish. Masks will be generated based on the keypoints. If the mask looks good to you. You can choose accept. Otherwise, you can either reject the mask or accept it and then use brush to make manual adjustments. 
+ 
+<img width="1000" alt="Screenshot 2024-11-27 at 5 14 10 PM" src="https://github.com/user-attachments/assets/d7f5f418-ab14-4a24-9b31-794800b7fe33">
