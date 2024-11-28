@@ -30,7 +30,7 @@ Step 4: Turn on "Auto-Annotation."
 <img width="996" alt="Screenshot 2024-11-27 at 4 44 22 PM" src="https://github.com/user-attachments/assets/89b3d9ac-610a-43fb-b067-bfff1100a444">
 Step 5: Segmentation Labeling.\
 There are three ways of labeling-- using brush, keypoint, or rectangle. 
-- **brush label**\
-    Click on Auto-Detect and choose brush
-<img width="995" alt="Screenshot 2024-11-27 at 4 54 56 PM" src="https://github.com/user-attachments/assets/9fb0078c-d7ce-40b1-a5d8-7512a4c7d9b8">
+- **Brush Label**\
+    Click on Auto-Detect and choose brush. Then choose Fish 1 under Brush Labels
 
+<img width="999" alt="Screenshot 2024-11-27 at 4 58 27 PM" src="https://github.com/user-attachments/assets/2f61b9cf-87a4-4a67-be07-11fd1491fe63">
