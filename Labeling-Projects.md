@@ -34,7 +34,7 @@ There are three ways of labeling-- using brush, keypoint, or rectangle.
     Click on "Auto-Detect" and choose brush. Then choose "Fish 1" under "Brush Labels."
 
 <img width="999" alt="Screenshot 2024-11-27 at 4 58 27 PM" src="https://github.com/user-attachments/assets/2f61b9cf-87a4-4a67-be07-11fd1491fe63">
-    Now you're able to manually draw segmentation mask for fish! 
+    Now you're able to manually draw segmentation mask for fish! \
 - **Keypoint Labels**\
     Click on "Auto-Detect" and choose keypoints. Then choose "Fish 3" under "Keypoint Labels."
 
