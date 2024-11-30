@@ -52,6 +52,6 @@ There are three ways of labeling-- using brush, keypoint, or rectangle.
 <img width="1001" alt="Screenshot 2024-11-29 at 7 00 54 PM" src="https://github.com/user-attachments/assets/f10df5c4-7962-41f1-a04b-3048ba596c61">
      Draw a bounding box around the target fish. A mask will be generated automatically based on the bounding box. If the mask looks good to you, you can choose accept it. Otherwise, you can either reject the mask or accept it and then use brush to make manual adjustments. Also remember to delete the bounding box labels afterwards.(We only need the segmentation labels!)
 
-**Criteria for labeling(important!)**: 
+**Criteria for labeling(important!)**: Please label all the fish that you can see. You can skip the fish that are too blurry in the image.
  
  
