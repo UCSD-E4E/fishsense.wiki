@@ -38,8 +38,7 @@ There are three ways of labeling-- using brush, keypoint, or rectangle.
 
 <img width="988" alt="Screenshot 2024-12-07 at 5 09 30 PM" src="https://github.com/user-attachments/assets/1918125c-7c48-437c-ac82-f1d05a15b086">
 
-
-    Now you're able to manually draw segmentation mask for fish! 
+Now you're able to manually draw segmentation mask for fish! 
 
 - **Keypoint Labels (recommended)**\
     Click on "Auto-Detect" and choose keypoints. Then choose "Fish 3" under "Keypoint Labels."
