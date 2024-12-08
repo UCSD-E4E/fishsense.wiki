@@ -22,16 +22,16 @@ You will be presented with images containing zero, one, or two lasers.  The majo
 
 # Grouper Moon
 **Step 1:** Make sure you already have an account on label studio. If not, refer back to "getting started" section.\
-Step 2: log in and select the Grouper Moon project. 
+**Step 2:** log in and select the Grouper Moon project. 
 <img width="781" alt="Screenshot 2024-11-27 at 1 31 32 PM" src="https://github.com/user-attachments/assets/f7aa89e5-1ce7-479e-a22b-1e3d3219d25e">
 
-Step 3: Select "Label All Tasks."
+**Step 3:** Select "Label All Tasks."
 <img width="769" alt="Screenshot 2024-11-27 at 1 44 58 PM" src="https://github.com/user-attachments/assets/9d241099-d527-42f6-b914-1183746ee6b8">
 
-Step 4: Turn on "Auto-Annotation."
+**Step 4:** Turn on "Auto-Annotation."
 <img width="996" alt="Screenshot 2024-11-27 at 4 44 22 PM" src="https://github.com/user-attachments/assets/89b3d9ac-610a-43fb-b067-bfff1100a444">
 
-Step 5: Start segmentation labeling.\
+**Step 5:** Start segmentation labeling.\
 There are three ways of labeling-- using brush, keypoint, or rectangle. 
 - **Brush Labels**\
     Choose brush. Then click "Fish 1" under "Brush Labels."
