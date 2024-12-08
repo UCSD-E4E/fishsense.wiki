@@ -44,7 +44,8 @@ Now you're able to manually draw segmentation mask for fish!
     Click on "Auto-Detect" and choose keypoints. Then choose "Fish 3" under "Keypoint Labels."
 
 <img width="982" alt="Screenshot 2024-11-27 at 5 04 11 PM" src="https://github.com/user-attachments/assets/d7098308-4cf2-4d59-a46e-0fd8a31fb352">
-    Place key points on the target fish(you can only put one key point at a time). A mask will be generated based on the key point.\
+   
+Place key points on the target fish(you can only put one key point at a time). A mask will be generated based on the key point.\
 If the mask looks good to you, accept it. If you need to make adjustments to the mask, select the mask and then use brush or eraser to adjust the mask.\
 Also remember to delete the key point labels afterwards.(We only need the segmentation labels!)
  
