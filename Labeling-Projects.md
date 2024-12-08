@@ -34,12 +34,14 @@ Step 4: Turn on "Auto-Annotation."
 Step 5: Start segmentation labeling.\
 There are three ways of labeling-- using brush, keypoint, or rectangle. 
 - **Brush Labels**\
-    Click on "Auto-Detect" and choose brush. Then choose "Fish 1" under "Brush Labels."
+    Choose brush. Then click "Fish 1" under "Brush Labels."
 
-<img width="999" alt="Screenshot 2024-11-27 at 4 58 27 PM" src="https://github.com/user-attachments/assets/2f61b9cf-87a4-4a67-be07-11fd1491fe63">
+<img width="988" alt="Screenshot 2024-12-07 at 5 09 30 PM" src="https://github.com/user-attachments/assets/1918125c-7c48-437c-ac82-f1d05a15b086">
+
+
     Now you're able to manually draw segmentation mask for fish! 
 
-- **Keypoint Labels**\
+- **Keypoint Labels (recommended)**\
     Click on "Auto-Detect" and choose keypoints. Then choose "Fish 3" under "Keypoint Labels."
 
 <img width="982" alt="Screenshot 2024-11-27 at 5 04 11 PM" src="https://github.com/user-attachments/assets/d7098308-4cf2-4d59-a46e-0fd8a31fb352">
@@ -47,7 +49,7 @@ There are three ways of labeling-- using brush, keypoint, or rectangle.
  
 <img width="1000" alt="Screenshot 2024-11-27 at 5 14 10 PM" src="https://github.com/user-attachments/assets/d7f5f418-ab14-4a24-9b31-794800b7fe33">
 
-- **Rectangle Labels**\
+- **Rectangle Labels (recommended)**\
      Click on "Auto-Detect" and choose keypoints. Then choose "Fish 5" under "Rectangle Labels."
 <img width="1001" alt="Screenshot 2024-11-29 at 7 00 54 PM" src="https://github.com/user-attachments/assets/f10df5c4-7962-41f1-a04b-3048ba596c61">
      Draw a bounding box around the target fish. A mask will be generated automatically based on the bounding box. If the mask looks good to you, you can choose accept it. Otherwise, you can either reject the mask or accept it and then use brush to make manual adjustments. Also remember to delete the bounding box labels afterwards.(We only need the segmentation labels!)
