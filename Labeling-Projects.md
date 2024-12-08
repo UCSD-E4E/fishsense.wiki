@@ -60,7 +60,9 @@ If the mask looks good to you, accept it. If you need to make adjustments to the
 Also remember to delete the bounding box labels afterwards.(We only need the segmentation labels!)
 
 **Criteria for labeling(important!)**:
-- Please label all the fish you can see. You can skip the fish that are too blurry in the image.\
+- Please label all the fish you can see. You can skip the fish that are too blurry in the image.
+
+
 **Special Cases**: 
 - Please label separate regions for individual fish. For example, if two fish overlap, we want two separate labels instead of only one label for both fish. 
  
