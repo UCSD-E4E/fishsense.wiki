@@ -21,7 +21,7 @@ You will be presented with images containing zero, one, or two lasers.  The majo
 
 
 # Grouper Moon
-Step 1: Make sure you already have an account on label studio. If not, refer back to "getting started" section.\
+**Step 1**: Make sure you already have an account on label studio. If not, refer back to "getting started" section.\
 Step 2: log in and select the Grouper Moon project. 
 <img width="781" alt="Screenshot 2024-11-27 at 1 31 32 PM" src="https://github.com/user-attachments/assets/f7aa89e5-1ce7-479e-a22b-1e3d3219d25e">
 
